@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+    background-color: #24353F;
+    font-family: "Titillium Web", sans-serif;
+}
+
+.card-title{
+   color: #17A2B8; 
+   font-size: 40px;
+   text-align: center;
+}
+
+.card{
+   background-color: #24353F;
+   border: 0;
+       box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+       padding: 48px;
+}
+
+.btn{
+    color: #17a2b8;
+    background-color: transparent;
+    background-image: none;
+    border-color: #17a2b8;
+}
+
+.btn:hover{
+    color: white;
+    background-color: #17A2B8;
+}
+
+.form-control {
+  background-color: transparent;  
+  border: 1px solid #fff;        
+  color: #fff;  
+  width: 737px;                  
+}
+
+.form-control::placeholder {
+  color: rgba(255,255,255,0.7);   
+}
+
+.form-control:focus {
+  background-color: transparent; 
+  border-color: #17A2B8;          
+  box-shadow: none;               
+  color: #fff;
+}
+
+
